@@ -1,1 +1,1 @@
-https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1#G1Cs1NpXoMvRIswDbTpjXjSbaQSdBlOiEG
+![](https://drive.google.com/drive/folders/1YFJHFV8FD_kO4ANgezFH2_3HwRh17DDz)
