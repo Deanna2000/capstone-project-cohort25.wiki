@@ -1,1 +1,1 @@
-![](https://github.com/Deanna2000/capstone-project-cohort25/blob/master/Wiki%20Images/Landing%20Page.png)
+![](https://github.com/Deanna2000/capstone-project-cohort25/blob/master/wiki_images/Landing%20Page.png)
