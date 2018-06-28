@@ -1,1 +1,1 @@
-![](https://drive.google.com/drive/u/0/folders/1YFJHFV8FD_kO4ANgezFH2_3HwRh17DDz?ogsrc=32)
+![](https://github.com/Deanna2000/capstone-project-cohort25/blob/master/wiki_images/Landing%20Page.png)
