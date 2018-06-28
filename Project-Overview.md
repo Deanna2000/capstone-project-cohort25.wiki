@@ -1,1 +1,0 @@
-![](https://github.com/Deanna2000/capstone-project-cohort25/blob/master/wiki_images/Landing%20Page.png)
